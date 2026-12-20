@@ -29,6 +29,3 @@ Python, Pandas, Spyder
 
 - `merge` and `join`
 - Data preparation with Pandas for a linear regression project
-
-- `merge` and `join`
-- Data preparation with Pandas for a linear regression project
